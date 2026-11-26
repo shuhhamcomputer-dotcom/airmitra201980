@@ -25,7 +25,10 @@ export default function PollutantBreakdownCard({
               className="flex items-center gap-3"
               aria-label={`${p.label}: ${p.value}${isDominant ? ", main pollutant" : ""}`}
             >
-              <span className="w-14 shrink-0 text-xs font-semibold text-ink-soft" aria-hidden="true">
+              <span
+                className="w-14 shrink-0 text-xs font-semibold text-ink-soft"
+                aria-hidden="true"
+              >
                 {p.label}
               </span>
               <span className="h-2 flex-1 rounded-full bg-line" aria-hidden="true">

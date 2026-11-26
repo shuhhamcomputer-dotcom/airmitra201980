@@ -43,8 +43,8 @@ export function computeImpact(aqi: AqiData, profile: Profile): ImpactMeter {
   const who = profile.household.includes("young_kids")
     ? "your child"
     : profile.household.includes("elderly")
-    ? "your elderly family member"
-    : "each person";
+      ? "your elderly family member"
+      : "each person";
 
   const cigarettesNote =
     `Breathing today's outdoor air ≈ smoking ${cigarettes} cigarette` +

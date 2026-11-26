@@ -92,8 +92,6 @@ describe("ChatDock", () => {
     await user.click(screen.getByRole("button", { name: "Ask AirMitra" }));
     await user.click(screen.getByRole("button", { name: "Should I wear a mask today?" }));
 
-    await waitFor(() =>
-      expect(screen.getByText(/Network error/i)).toBeInTheDocument()
-    );
+    await waitFor(() => expect(screen.getByText(/Network error/i)).toBeInTheDocument());
   });
 });

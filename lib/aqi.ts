@@ -45,9 +45,7 @@ export async function fetchAqi(city: string): Promise<AqiData> {
     );
   }
 
-  const url = `https://api.waqi.info/feed/${encodeURIComponent(
-    normalizedCity
-  )}/?token=${token}`;
+  const url = `https://api.waqi.info/feed/${encodeURIComponent(normalizedCity)}/?token=${token}`;
 
   const res = await fetch(url, { cache: "no-store" });
   if (!res.ok) {
@@ -71,9 +69,7 @@ export async function fetchAqi(city: string): Promise<AqiData> {
   };
 
   if (json.status !== "ok" || typeof json.data === "string") {
-    throw new Error(
-      `Could not find air-quality data for "${city}". Try a larger nearby city.`
-    );
+    throw new Error(`Could not find air-quality data for "${city}". Try a larger nearby city.`);
   }
 
   const d = json.data;
@@ -81,7 +77,7 @@ export async function fetchAqi(city: string): Promise<AqiData> {
   const pm25 = d.iaqi?.pm25?.v ?? null;
   const dominant = d.dominentpol
     ? (POLLUTANT_LABELS[d.dominentpol as keyof typeof POLLUTANT_LABELS] ??
-        d.dominentpol.toUpperCase())
+      d.dominentpol.toUpperCase())
     : null;
 
   const pollutants: PollutantReading[] = (

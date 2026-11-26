@@ -9,13 +9,7 @@ const SUGGESTIONS = [
   "Should I wear a mask today?",
 ];
 
-export default function ChatDock({
-  profile,
-  aqi,
-}: {
-  profile: Profile;
-  aqi: AqiData;
-}) {
+export default function ChatDock({ profile, aqi }: { profile: Profile; aqi: AqiData }) {
   const [open, setOpen] = useState(false);
   const [messages, setMessages] = useState<ChatMessage[]>([]);
   const [input, setInput] = useState("");
@@ -54,15 +48,10 @@ export default function ChatDock({
       });
       const data = await res.json();
       const reply =
-        res.ok && data.reply
-          ? data.reply
-          : data.error || "Sorry, I couldn't answer that just now.";
+        res.ok && data.reply ? data.reply : data.error || "Sorry, I couldn't answer that just now.";
       setMessages([...next, { role: "assistant", content: reply }]);
     } catch {
-      setMessages([
-        ...next,
-        { role: "assistant", content: "Network error — please try again." },
-      ]);
+      setMessages([...next, { role: "assistant", content: "Network error — please try again." }]);
     } finally {
       setLoading(false);
       requestAnimationFrame(() =>
@@ -110,21 +99,15 @@ export default function ChatDock({
                 <div key={i} className={m.role === "user" ? "text-right" : "text-left"}>
                   <p
                     className={`inline-block max-w-[85%] rounded-lg px-3.5 py-2 text-sm ${
-                      m.role === "user"
-                        ? "bg-ink text-paper"
-                        : "bg-jade-soft text-ink"
+                      m.role === "user" ? "bg-ink text-paper" : "bg-jade-soft text-ink"
                     }`}
                   >
-                    <span className="sr-only">
-                      {m.role === "user" ? "You: " : "AirMitra: "}
-                    </span>
+                    <span className="sr-only">{m.role === "user" ? "You: " : "AirMitra: "}</span>
                     {m.content}
                   </p>
                 </div>
               ))}
-              {loading && (
-                <p className="text-sm text-ink-soft">AirMitra is thinking…</p>
-              )}
+              {loading && <p className="text-sm text-ink-soft">AirMitra is thinking…</p>}
             </div>
           )}
 

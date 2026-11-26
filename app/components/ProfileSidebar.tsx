@@ -1,10 +1,4 @@
-import type {
-  CommuteMode,
-  CookingFuel,
-  ExerciseHabit,
-  HouseholdTag,
-  Profile,
-} from "@/lib/types";
+import type { CommuteMode, CookingFuel, ExerciseHabit, HouseholdTag, Profile } from "@/lib/types";
 import { MAX_COMMUTE_KM } from "@/lib/constants";
 
 type SelectOption<T> = { value: T; label: string };

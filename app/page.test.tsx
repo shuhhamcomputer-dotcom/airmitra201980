@@ -75,8 +75,6 @@ describe("Home", () => {
     const user = userEvent.setup();
     render(<Home />);
     await user.clear(screen.getByLabelText("City"));
-    expect(screen.getByRole("alert")).toHaveTextContent(
-      "Enter a city to see its air quality."
-    );
+    expect(screen.getByRole("alert")).toHaveTextContent("Enter a city to see its air quality.");
   });
 });

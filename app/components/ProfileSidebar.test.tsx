@@ -8,7 +8,12 @@ import { DEFAULT_PROFILE } from "@/lib/constants";
 describe("ProfileSidebar", () => {
   it("marks selected household tags with aria-pressed", () => {
     render(
-      <ProfileSidebar profile={DEFAULT_PROFILE} onChange={() => {}} loading={false} updatedAt={null} />
+      <ProfileSidebar
+        profile={DEFAULT_PROFILE}
+        onChange={() => {}}
+        loading={false}
+        updatedAt={null}
+      />
     );
     expect(screen.getByRole("button", { name: "Young kids" })).toHaveAttribute(
       "aria-pressed",
@@ -24,7 +29,12 @@ describe("ProfileSidebar", () => {
     const user = userEvent.setup();
     const onChange = vi.fn();
     render(
-      <ProfileSidebar profile={DEFAULT_PROFILE} onChange={onChange} loading={false} updatedAt={null} />
+      <ProfileSidebar
+        profile={DEFAULT_PROFILE}
+        onChange={onChange}
+        loading={false}
+        updatedAt={null}
+      />
     );
     await user.click(screen.getByRole("button", { name: "Elderly" }));
     expect(onChange).toHaveBeenCalledWith(
@@ -49,7 +59,12 @@ describe("ProfileSidebar", () => {
 
   it("shows the loading status while a plan is being fetched", () => {
     render(
-      <ProfileSidebar profile={DEFAULT_PROFILE} onChange={() => {}} loading={true} updatedAt={null} />
+      <ProfileSidebar
+        profile={DEFAULT_PROFILE}
+        onChange={() => {}}
+        loading={true}
+        updatedAt={null}
+      />
     );
     expect(screen.getByText(/Reading today's air/i)).toBeInTheDocument();
   });
@@ -70,7 +85,12 @@ describe("ProfileSidebar", () => {
     const user = userEvent.setup();
     const onChange = vi.fn();
     render(
-      <ProfileSidebar profile={DEFAULT_PROFILE} onChange={onChange} loading={false} updatedAt={null} />
+      <ProfileSidebar
+        profile={DEFAULT_PROFILE}
+        onChange={onChange}
+        loading={false}
+        updatedAt={null}
+      />
     );
     await user.click(screen.getByRole("button", { name: "Young kids" }));
     expect(onChange).toHaveBeenCalledWith(expect.objectContaining({ household: ["none"] }));
@@ -80,7 +100,12 @@ describe("ProfileSidebar", () => {
     const user = userEvent.setup();
     const onChange = vi.fn();
     render(
-      <ProfileSidebar profile={DEFAULT_PROFILE} onChange={onChange} loading={false} updatedAt={null} />
+      <ProfileSidebar
+        profile={DEFAULT_PROFILE}
+        onChange={onChange}
+        loading={false}
+        updatedAt={null}
+      />
     );
     await user.selectOptions(screen.getByLabelText("Commute"), "transit");
     expect(onChange).toHaveBeenCalledWith(expect.objectContaining({ commute: "transit" }));
@@ -90,7 +115,12 @@ describe("ProfileSidebar", () => {
     const user = userEvent.setup();
     const onChange = vi.fn();
     render(
-      <ProfileSidebar profile={DEFAULT_PROFILE} onChange={onChange} loading={false} updatedAt={null} />
+      <ProfileSidebar
+        profile={DEFAULT_PROFILE}
+        onChange={onChange}
+        loading={false}
+        updatedAt={null}
+      />
     );
     await user.selectOptions(screen.getByLabelText("Outdoor exercise"), "evening");
     expect(onChange).toHaveBeenCalledWith(expect.objectContaining({ exercise: "evening" }));
@@ -102,7 +132,12 @@ describe("ProfileSidebar", () => {
   it("updates commuteKm from the number input and falls back to 0 for invalid input", () => {
     const onChange = vi.fn();
     render(
-      <ProfileSidebar profile={DEFAULT_PROFILE} onChange={onChange} loading={false} updatedAt={null} />
+      <ProfileSidebar
+        profile={DEFAULT_PROFILE}
+        onChange={onChange}
+        loading={false}
+        updatedAt={null}
+      />
     );
     const kmInput = screen.getByLabelText(/km one-way/i);
 

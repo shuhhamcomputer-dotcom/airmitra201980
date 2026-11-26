@@ -8,8 +8,12 @@ import type { SmogPlan } from "@/lib/types";
 const plan: SmogPlan = {
   headline: "Protect the kids today",
   aqiSummary: "Air is unhealthy.",
-  routines: [{ title: "Skip the jog", action: "Stay in", why: "Traffic peaks", impact: "Less dose" }],
-  indoor: [{ title: "DIY HEPA", action: "Build a box fan", why: "Filters PM2.5", impact: "Cleaner room" }],
+  routines: [
+    { title: "Skip the jog", action: "Stay in", why: "Traffic peaks", impact: "Less dose" },
+  ],
+  indoor: [
+    { title: "DIY HEPA", action: "Build a box fan", why: "Filters PM2.5", impact: "Cleaner room" },
+  ],
   sustainable: [],
 };
 

@@ -11,9 +11,9 @@ describe("DashboardShell", () => {
       </DashboardShell>
     );
 
-    expect(
-      screen.getByRole("complementary", { name: "Household profile" })
-    ).toHaveTextContent("Sidebar content");
+    expect(screen.getByRole("complementary", { name: "Household profile" })).toHaveTextContent(
+      "Sidebar content"
+    );
 
     const main = screen.getByText("Main content").closest("main");
     expect(main).toHaveAttribute("id", "main-content");

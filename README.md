@@ -10,22 +10,22 @@ alternatives — and it makes the **direct impact of every choice crystal clear*
 
 > Built for the GenAI winter-smog / urban air-pollution challenge.
 
-| Dashboard | Ask AirMitra |
-|---|---|
+| Dashboard                                               | Ask AirMitra                                            |
+| ------------------------------------------------------- | ------------------------------------------------------- |
 | ![AirMitra dashboard](public/screenshots/dashboard.png) | ![Ask AirMitra chat panel](public/screenshots/chat.png) |
 
 ---
 
 ## ✨ What it does (maps to the challenge)
 
-| Challenge requirement | In AirMitra |
-|---|---|
-| Low-emission daily routines | "Daily routines" cards, tailored to AQI + commute + exercise habits |
-| Indoor air-quality hacks | "Indoor air hacks" cards (DIY HEPA box-fan, sealing rooms, cooking fuel, etc.) |
-| Sustainable alternatives | "Sustainable swaps" cards (transit, cleaner cooking, etc.) |
-| Explain the direct impact | Every tip has an **Impact** line; plus a live **Impact Meter** (cigarettes-equivalent exposure + kg CO₂ saved) |
-| Tailored to location | Live AQI fetched for the user's **city** |
-| Tailored to lifestyle | Advice changes for kids / elderly / asthma / pregnancy, commute mode, exercise timing, cooking fuel |
+| Challenge requirement       | In AirMitra                                                                                                    |
+| --------------------------- | -------------------------------------------------------------------------------------------------------------- |
+| Low-emission daily routines | "Daily routines" cards, tailored to AQI + commute + exercise habits                                            |
+| Indoor air-quality hacks    | "Indoor air hacks" cards (DIY HEPA box-fan, sealing rooms, cooking fuel, etc.)                                 |
+| Sustainable alternatives    | "Sustainable swaps" cards (transit, cleaner cooking, etc.)                                                     |
+| Explain the direct impact   | Every tip has an **Impact** line; plus a live **Impact Meter** (cigarettes-equivalent exposure + kg CO₂ saved) |
+| Tailored to location        | Live AQI fetched for the user's **city**                                                                       |
+| Tailored to lifestyle       | Advice changes for kids / elderly / asthma / pregnancy, commute mode, exercise timing, cooking fuel            |
 
 ## 🤖 Where GenAI is used (and how)
 

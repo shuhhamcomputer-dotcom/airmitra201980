@@ -20,9 +20,19 @@ export default function PlanCard({ plan }: { plan: SmogPlan }) {
   const tabs = useMemo(
     () =>
       [
-        { key: "routines", label: "Daily routines", tips: plan.routines, accent: "var(--ink-soft)" },
+        {
+          key: "routines",
+          label: "Daily routines",
+          tips: plan.routines,
+          accent: "var(--ink-soft)",
+        },
         { key: "indoor", label: "Indoor air hacks", tips: plan.indoor, accent: "var(--marigold)" },
-        { key: "sustainable", label: "Sustainable swaps", tips: plan.sustainable, accent: "var(--jade)" },
+        {
+          key: "sustainable",
+          label: "Sustainable swaps",
+          tips: plan.sustainable,
+          accent: "var(--jade)",
+        },
       ].filter((t) => t.tips.length),
     [plan]
   );
@@ -36,7 +46,11 @@ export default function PlanCard({ plan }: { plan: SmogPlan }) {
     <div className="rounded-xl border border-line bg-surface p-6">
       <h2 className="text-xl font-black tracking-tight text-ink">{plan.headline}</h2>
 
-      <div role="tablist" aria-label="Plan categories" className="mt-5 flex flex-wrap gap-5 border-b border-line">
+      <div
+        role="tablist"
+        aria-label="Plan categories"
+        className="mt-5 flex flex-wrap gap-5 border-b border-line"
+      >
         {tabs.map((t, i) => (
           <button
             key={t.key}

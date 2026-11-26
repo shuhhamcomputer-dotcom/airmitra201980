@@ -18,13 +18,7 @@ export const MAX_CITY_LENGTH = 80;
 export const MAX_CHAT_MESSAGES = 20;
 export const MAX_MESSAGE_LENGTH = 500;
 
-const HOUSEHOLD_TAGS: HouseholdTag[] = [
-  "young_kids",
-  "elderly",
-  "respiratory",
-  "pregnant",
-  "none",
-];
+const HOUSEHOLD_TAGS: HouseholdTag[] = ["young_kids", "elderly", "respiratory", "pregnant", "none"];
 const COMMUTE_MODES: CommuteMode[] = ["car", "transit", "walk_cycle", "wfh"];
 const EXERCISE_HABITS: ExerciseHabit[] = ["morning", "evening", "none"];
 const COOKING_FUELS: CookingFuel[] = ["lpg", "biomass", "electric"];

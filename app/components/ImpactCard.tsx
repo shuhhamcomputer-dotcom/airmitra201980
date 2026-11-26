@@ -14,23 +14,15 @@ export default function ImpactCard({ impact }: { impact: ImpactMeter }) {
               cigarettes / day, equivalent
             </span>
           </div>
-          <p className="mt-2 text-sm leading-relaxed text-ink-soft">
-            {impact.cigarettesNote}
-          </p>
+          <p className="mt-2 text-sm leading-relaxed text-ink-soft">{impact.cigarettesNote}</p>
         </div>
 
         <div className="pt-5 sm:pt-0 sm:pl-8">
           <div className="flex items-baseline gap-2">
-            <span className="text-4xl font-black tabular-nums text-jade">
-              {impact.co2SavedKg}
-            </span>
-            <span className="text-sm font-semibold text-ink-soft">
-              kg CO₂ you can save today
-            </span>
+            <span className="text-4xl font-black tabular-nums text-jade">{impact.co2SavedKg}</span>
+            <span className="text-sm font-semibold text-ink-soft">kg CO₂ you can save today</span>
           </div>
-          <p className="mt-2 text-sm leading-relaxed text-ink-soft">
-            {impact.co2Note}
-          </p>
+          <p className="mt-2 text-sm leading-relaxed text-ink-soft">{impact.co2Note}</p>
         </div>
       </div>
     </div>

@@ -70,9 +70,7 @@ describe("validateChatMessages", () => {
   });
 
   it("rejects blank content", () => {
-    expect(() => validateChatMessages([{ role: "user", content: "   " }])).toThrow(
-      ValidationError
-    );
+    expect(() => validateChatMessages([{ role: "user", content: "   " }])).toThrow(ValidationError);
   });
 
   it("rejects a non-object entry in the messages array", () => {

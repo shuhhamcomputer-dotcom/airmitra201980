@@ -50,10 +50,7 @@ export default function Home() {
       </p>
 
       {displayError && (
-        <p
-          role="alert"
-          className="mb-6 border-l-2 border-[#bf4b3c] pl-4 text-sm text-[#963a2e]"
-        >
+        <p role="alert" className="mb-6 border-l-2 border-[#bf4b3c] pl-4 text-sm text-[#963a2e]">
           {displayError}
         </p>
       )}
@@ -89,9 +86,9 @@ export default function Home() {
             <PlanCard plan={result.plan} />
 
             <p className="pt-2 text-xs text-ink-soft/70">
-              Impact estimates use published heuristics (PM2.5↔cigarettes;
-              standard transport CO₂ factors). Advice is informational, not
-              medical. Built on Groq (GPT-OSS 120B) and live WAQI air-quality data.
+              Impact estimates use published heuristics (PM2.5↔cigarettes; standard transport CO₂
+              factors). Advice is informational, not medical. Built on Groq (GPT-OSS 120B) and live
+              WAQI air-quality data.
             </p>
           </div>
         </div>

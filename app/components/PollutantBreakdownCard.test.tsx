@@ -17,9 +17,7 @@ describe("PollutantBreakdownCard", () => {
   });
 
   it("renders nothing when there are no pollutant readings", () => {
-    const { container } = render(
-      <PollutantBreakdownCard pollutants={[]} dominant={null} />
-    );
+    const { container } = render(<PollutantBreakdownCard pollutants={[]} dominant={null} />);
     expect(container).toBeEmptyDOMElement();
   });
 });

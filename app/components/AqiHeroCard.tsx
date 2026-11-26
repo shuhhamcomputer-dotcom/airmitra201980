@@ -13,10 +13,7 @@ export default function AqiHeroCard({
   const s = aqiStyle(aqi.category);
 
   return (
-    <div
-      className="rounded-2xl px-6 py-7 sm:px-8 sm:py-9"
-      style={{ background: s.wash }}
-    >
+    <div className="rounded-2xl px-6 py-7 sm:px-8 sm:py-9" style={{ background: s.wash }}>
       <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
         <div>
           <div className="flex items-center gap-2">
@@ -49,17 +46,13 @@ export default function AqiHeroCard({
           {aqi.pm25 != null && (
             <>
               <dt className="text-ink-soft sm:order-2">PM2.5</dt>
-              <dd className="font-semibold text-ink sm:order-1">
-                {aqi.pm25} µg/m³
-              </dd>
+              <dd className="font-semibold text-ink sm:order-1">{aqi.pm25} µg/m³</dd>
             </>
           )}
           {aqi.dominantPollutant && (
             <>
               <dt className="text-ink-soft sm:order-2">Main pollutant</dt>
-              <dd className="font-semibold text-ink sm:order-1">
-                {aqi.dominantPollutant}
-              </dd>
+              <dd className="font-semibold text-ink sm:order-1">{aqi.dominantPollutant}</dd>
             </>
           )}
         </dl>
